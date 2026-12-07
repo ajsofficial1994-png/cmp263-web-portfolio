@@ -1,0 +1,8 @@
+@charset "UTF-8";
+/* Silk Road Costume Design - Lab 8 */
+/* Native type layers in Photoshop are h1-lg, body-copy-lg, h1-iphone, body-copy-iphone. */
+/* CSS below is generated from intended design values, not Copy CSS in Photoshop. */
+.h1-lg { font: bold 36px Arial, sans-serif; color: #fff; line-height: 1.1; }
+.body-copy-lg { font: 20px/1.4 Arial, sans-serif; color: #f9f9f9; }
+.h1-iphone { font: bold 26px/1.2 Arial, sans-serif; color: #fff; }
+.body-copy-iphone { font: 14px/1.45 Arial, sans-serif; color: #fff; }
