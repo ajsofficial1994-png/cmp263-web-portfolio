@@ -82,3 +82,26 @@ footer { background:var(--navy); color:white; text-align:center; padding:32px 20
   .social-action { transition: none; }
   .social-action:hover { transform: none; }
 }
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 1rem;
+  z-index: 3;
+  padding: 0.6rem 1rem;
+  background: var(--navy);
+  color: white;
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (max-width: 760px) {
+  .nav-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
